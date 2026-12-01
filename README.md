@@ -14,6 +14,12 @@ A poor field photo, an unfamiliar condition or non-disease damage can make a con
 
 **First user:** Grower or field worker checking one crop under unreliable connectivity, backed by an agronomy reviewer.
 
+## Where to start
+
+- **Team:** [Roadmap and milestone gates](docs/ROADMAP.md)
+- **Coding agents:** [Repository instructions](AGENTS.md)
+- **Current status:** planning only. The roadmap identifies the first build step and what must be confirmed before coding.
+
 ## Start here
 
 1. [Market research](docs/MARKET-RESEARCH.md)
